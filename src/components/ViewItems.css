@@ -1,0 +1,19 @@
+.view-container {
+  padding: 20px;
+}
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+.item-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 6px;
+  background: white;
+}
+.item-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}

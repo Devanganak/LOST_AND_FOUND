@@ -1,0 +1,16 @@
+.report-container {
+  border: 1px solid #ddd;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+.report-container form {
+  display: flex;
+  flex-direction: column;
+}
+.report-container input, .report-container textarea, .report-container select {
+  margin: 10px 0;
+  padding: 8px;
+}

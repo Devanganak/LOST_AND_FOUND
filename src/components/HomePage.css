@@ -1,0 +1,43 @@
+.home-container {
+  background: #eef3fb;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.home-card h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.home-card p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.home-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 10px;
+  width: 200px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: #0056b3;
+}
